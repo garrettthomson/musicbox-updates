@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.5.11",
+ "released": "2026-12-04",
+ "notes": "Fixes the Pad running out of memory after playing several new albums (Spotify's song cache now stays small), which made playback stop and start and could lock the Pad up until it was unplugged.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.5.11/musicbox_release_2.5.11.zip",
+  "sha256": "cf43c42b90cc12b1814c7a89ade4fdea8c1852bc077c4a4f44d3b57d66f810cf",
+  "size": 256215
+ }
+}
