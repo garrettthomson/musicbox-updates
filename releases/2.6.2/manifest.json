@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.2",
+ "released": "2026-12-11",
+ "notes": "Better audiobooks. Back and Next now move by chapter, also in books that come as one file (like Libro.fm's M4B downloads), and Next no longer ends a book. Books back up a few seconds when you carry on after a break, two tiles for the same book each keep their own place, and finished books start over. New sleep timer on the Now screen: 15 to 90 minutes or the end of the chapter.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.2/musicbox_release_2.6.2.zip",
+  "sha256": "5633ba69b2b26219dc06cb9981840bb157b4ae9c25cdccdc0b533b5346d14d3e",
+  "size": 275448
+ }
+}
