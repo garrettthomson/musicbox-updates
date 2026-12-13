@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.5",
+ "released": "2026-12-13",
+ "notes": "Adding music from Safari on a Mac or iPhone works again (it used to stop partway). Songs still being sent no longer show in the Library. Your own albums with no cover get one from the internet. Apple Music is taken off for now.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.5/musicbox_release_2.6.5.zip",
+  "sha256": "f82a3647bde04861f16f834be6239a0fd9960e90086b1adb6a79c187db8fedf0",
+  "size": 263629
+ }
+}
