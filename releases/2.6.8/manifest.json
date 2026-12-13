@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.8",
+ "released": "2026-12-13",
+ "notes": "Free classics search works again: LibriVox only matched exact titles and answered 'not found' as an error. Searches like 'Alice in Wonderland' now find the book.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.8/musicbox_release_2.6.8.zip",
+  "sha256": "b22f486a9a5d207c143e471aa069166bc1670574060ff78390598bc5a54ad8b7",
+  "size": 279380
+ }
+}
