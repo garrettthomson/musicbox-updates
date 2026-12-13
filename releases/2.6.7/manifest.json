@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.7",
+ "released": "2026-12-13",
+ "notes": "The startup and goodbye chimes are no longer full blast. New chime volume slider in Settings > Startup sound (starts at 40%).",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.7/musicbox_release_2.6.7.zip",
+  "sha256": "8c87bb6e50726667f4dc70c4c0a2e7f86bd980e1444316db4435b3260b58a71d",
+  "size": 278818
+ }
+}
