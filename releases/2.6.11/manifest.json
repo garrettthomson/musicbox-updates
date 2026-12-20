@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.11",
+ "released": "2026-12-19",
+ "notes": "Albums play through and then stop. When a tile's album or playlist ends, the box now pauses instead of letting Spotify keep going with similar songs (autoplay). Setting the tile down again plays the album from the top.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.11/musicbox_release_2.6.11.zip",
+  "sha256": "10c70ad1efcc1ff83cf506f116d466dd92f6c5782de71e60f711bc93c82ab7bf",
+  "size": 291846
+ }
+}
