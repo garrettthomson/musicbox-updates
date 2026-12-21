@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.12",
+ "released": "2026-12-21",
+ "notes": "The box's buttons now only control the tile. Back and Next stay inside the album or playlist the tile started: Next on the last song does nothing, Back never leaves the album, and with no tile on the box (or after the album has finished) the buttons do nothing. They can no longer start Spotify's autoplay or other music. The phone app's Back, Next and Play follow the same rule. The volume knob always works.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.12/musicbox_release_2.6.12.zip",
+  "sha256": "32f3049f58baeb64964a30f7605273e2e634fd50ba7a0e5df21721554c0d1656",
+  "size": 297801
+ }
+}
