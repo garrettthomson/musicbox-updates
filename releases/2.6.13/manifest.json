@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.13",
+ "released": "2026-12-22",
+ "notes": "Fixes tiles that blinked but didn't play: the box no longer mistakes the first song of a tile's album for Spotify autoplay and pauses it. Includes 2.6.12 (box buttons only control the tile's music).",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.13/musicbox_release_2.6.13.zip",
+  "sha256": "f15ce114385bbad56723892657f3d39066dd7c431126a12c904be6a88cc2aa19",
+  "size": 298596
+ }
+}
