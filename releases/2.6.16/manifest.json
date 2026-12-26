@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.16",
+ "released": "2026-12-26",
+ "notes": "Headphone mode: on boxes with a headphone jack sensor, plugging headphones in turns the volume down to a safe level with its own cap and plays the music flat (no speaker sound setting); unplugging puts the speaker settings back.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.16/musicbox_release_2.6.16.zip",
+  "sha256": "d7ce6fb85139ef0c693c11647630e5e63a9f7756bfc90d7b57b3eefe9c5b765e",
+  "size": 308957
+ }
+}
