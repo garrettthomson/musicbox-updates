@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "version": "2.6.14",
+ "released": "2026-12-23",
+ "notes": "Shows how much room is left on the box's memory card: a storage bar in Library, Add music and Settings, with a heads-up when it's getting full.",
+ "min_version": "2.5.0",
+ "zip": {
+  "url": "https://github.com/garrettthomson/musicbox-updates/releases/download/v2.6.14/musicbox_release_2.6.14.zip",
+  "sha256": "c8a978168378c11f38e344e10416df2204ec5a9b8668d08f8fe9f7dc770b7812",
+  "size": 301247
+ }
+}
